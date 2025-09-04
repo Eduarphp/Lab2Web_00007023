@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 10px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.item {
+  background-color: orange;
+  border: 2px solid #333;
+  border-radius: 5px;
+  text-align: center;
+  padding: 20px;
+}
+
+.item img {
+  max-width: 80%;
+  height: auto;
+}
+
